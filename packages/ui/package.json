@@ -1,0 +1,11 @@
+{
+  "name": "@test/ui",
+  "version": "0.1.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "echo 'ui build done'"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0"
+  }
+}
